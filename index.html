@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ASAP MONITOR</title>
+    
+    <!-- External Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Project CSS -->
+    <link rel="stylesheet" href="src/css/tailwind.css" />
+    <link rel="stylesheet" href="src/css/variables.css" />
+    <link rel="stylesheet" href="src/css/components.css" />
+</head>
+<body class="min-h-screen flex">
+
+    <!-- Sidebar Component -->
+    <aside id="sidebar-container"></aside>
+
+    <!-- Main Content -->
+    <main id="main-container" class="ml-52 flex-1 min-h-screen p-5">
+        <!-- Top Bar Component -->
+        <div id="topbar-container"></div>
+        
+        <!-- Alert Area -->
+        <div id="alert-area" class="space-y-2 mb-4"></div>
+
+        <!-- Sensors Section -->
+        <div id="sensors-container"></div>
+
+        <!-- Devices Section -->
+        <div id="devices-container"></div>
+
+        <!-- Charts Section -->
+        <div id="charts-container"></div>
+    </main>
+
+    <!-- Popup Component -->
+    <div id="popup-container"></div>
+
+    <!-- Project JavaScript -->
+    <script src="src/js/utils.js"></script>
+    <script src="src/js/data.js"></script>
+    <script src="src/js/alerts.js"></script>
+    <script src="src/js/charts.js"></script>
+    <script src="src/js/sensors.js"></script>
+    <script src="src/js/devices.js"></script>
+    <script src="src/js/ui.js"></script>
+    <script src="src/js/main.js"></script>
+</body>
+</html>
